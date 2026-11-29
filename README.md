@@ -6,6 +6,9 @@ Produce chart-ready axis limits and labeled tick spacing from raw data. This Bly
 
 A constant series collapses a chart axis; raw decimal steps make labels hard to read. Expand the domain before choosing a tick lattice. [D3, ticks and steps](https://d3js.org/d3-array/ticks)
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-flamingo](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-flamingo.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-flamingo)
+
 ## Editor extension
 
 Install **RahulChaube.blyx-flamingo** to run the worked example and use the framework’s function completions in a Blyx file. Open an empty `.blyx` file, enter `blyx-flamingo-demo`, then choose **Blyx: Run File**. [Editor downloads](https://www.blyx-lang.space/packages/flamingo#editor) · [Download the extension](https://github.com/Rahulchaube1/blyxxxx/releases/download/framework-editors-v0.1.0/blyx-flamingo-0.1.0.vsix) · [Starter with framework source](https://github.com/Rahulchaube1/blyxxxx/releases/download/framework-editors-v0.1.0/blyx-flamingo-starter-0.1.0.zip)
